@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Products</title></head>
+<body>
+<h1>Our Machines</h1>
+
+<p><a href="product-xc938.html">XC938 Wheel Loader</a></p>
+<p><a href="product-sy135.html">SY135 Excavator</a></p>
+
+<a href="index.html">Back Home</a>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>About</title></head>
+<body>
+
+<h1>About Us</h1>
+<p>We are a professional construction machinery supplier with 10+ years export experience.</p>
+<p>Factory Direct | Fast Delivery | Export to 30+ Countries</p>
+
+<a href="index.html">Back Home</a>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head><title>XC938 Loader</title></head>
+<body>
+
+<h1>XC938 Wheel Loader</h1>
+
+<ul>
+<li>Engine: 178HP</li>
+<li>Bucket: 2.0m³</li>
+<li>Weight: 10.8T</li>
+<li>Condition: Brand New</li>
+</ul>
+
+<p>Price: USD 25,000 – 38,000</p>
+<p>Shipping: 40HQ / FR / Bulk</p>
+
+<a href="contact.html">Get Quote</a>
+
+</body>
+</html>

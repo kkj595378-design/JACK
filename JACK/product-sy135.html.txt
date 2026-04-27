@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><title>SY135 Excavator</title></head>
+<body>
+
+<h1>SY135C Excavator</h1>
+
+<ul>
+<li>Weight: 13 Ton</li>
+<li>Bucket: 0.6m³</li>
+<li>Condition: Brand New</li>
+</ul>
+
+<p>Price: USD 30,000 – 45,000</p>
+<p>Shipping: 40HQ / Bulk</p>
+
+<a href="contact.html">Get Quote</a>
+
+</body>
+</html>
